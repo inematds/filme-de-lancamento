@@ -50,6 +50,35 @@ Depois, basta pedir `siga o arquivo prompts/P1`, e assim por diante. Você não 
 
 O exemplo fala do próprio INEMA.CLUB: [`guia/assets/filme-inema.mp4`](guia/assets/filme-inema.mp4). São 28,9 s em 1920x1080, a 30 quadros por segundo, com 7 cenas, música e efeitos.
 
+## Quanto custa
+
+O guia e o kit são grátis. Você precisa de um computador e de um plano pago do Claude: o mais barato com Claude Code custava US$ 20 por mês em 18/11/2026, no pagamento mensal. O kit não usa API paga nem cobra por filme. Confira o preço atual no site oficial.
+
+- **🧠 IA:** O Claude Code faz perguntas, escreve a história, monta as cenas, anima, põe os sons e corrige. Tudo isso gasta o limite do seu plano.
+- **⚙️ Programa, sem IA:** Medir a música, conferir as cenas, tirar imagens paradas e gerar o vídeo. Roda no seu computador, com programas gratuitos.
+
+## O que vem no kit
+
+Este kit serve para você fazer um filme de lançamento de cerca de 30 segundos para o seu negócio conversando com a IA, sem programa de edição. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Pedido da história](prompts/P1-historia-do-problema.md)**: pede à IA 3 versões da história, do problema do cliente até a chamada final, para você escolher uma.
+- **[Pedido das provas reais](prompts/P2-telas-e-numeros-reais.md)**: organiza suas fotos, telas e números numa tabela e manda tirar do filme o número que não tem fonte.
+- **[Pedido das imagens paradas](prompts/P3-imagens-paradas.md)**: monta cada cena como imagem parada, para você aprovar o visual antes de animar.
+- **[Pedidos de ritmo e sons](prompts/P4-musica-e-batida.md)**: orientam a IA a trocar as cenas na batida da música e a pôr som só no que se vê na tela.
+- **[Pedidos de marca e correção](prompts/P7-sua-marca.md)**: trocam o exemplo pelo seu logo, cores e textos e corrigem o filme pelo segundo que você apontar.
+- **[Filme de exemplo editável](filme/index.html)**: traz um filme de 29 segundos em 7 cenas, com efeitos sonoros, que a IA usa como modelo para o seu.
+
+**O que vem junto**
+
+- **[Passo a passo para começar](COMECE-AQUI.md)**: mostra o que separar, os custos, o caminho em 9 passos e o que dizer à IA quando algo trava.
+- **[Medidor de batidas](ferramentas/mapa_batidas.py)**: mede o ritmo de uma música em WAV (tipo de arquivo de áudio) e aponta onde a energia mais sobe. Usa Python.
+- **[Gerador de efeitos sonoros](ferramentas/gerar_sfx.py)**: cria 30 efeitos, como estalos, cliques e impactos, sem usar gravações de terceiros. Usa Python.
+- **[Três listas de conferência](checklists)**: mostram o que olhar antes de gerar o vídeo, depois de gerar e antes de enviar a alguém.
+- **[Método da amostra](amostra/METODO-DA-AMOSTRA.md)**: ensina a fazer uma amostra curta para outro negócio e traz mensagens prontas para enviar em privado.
+- **[Avisos de licença](AVISOS.md)**: explica o que pode ir no filme do seu negócio e avisa que a música do exemplo não serve para uso comercial.
+
 ---
 
 ## O processo, do início ao fim

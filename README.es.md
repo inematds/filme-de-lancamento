@@ -52,6 +52,35 @@ Después, solo tienes que pedir `sigue el archivo prompts/P1`, y así sucesivame
 
 El ejemplo habla del propio INEMA.CLUB: [`guia/assets/filme-inema.mp4`](guia/assets/filme-inema.mp4). Dura 28,9 s, está en 1920x1080, a 30 cuadros por segundo, y tiene 7 escenas, música y efectos.
 
+## Cuánto cuesta
+
+La guía y el kit son gratis. Necesitas una computadora y un plan de pago de Claude: el más barato con Claude Code costaba US$ 20 al mes al 18/11/2026, con pago mensual. El kit no usa API de pago ni cobra por película. Revisa el precio actual en el sitio oficial.
+
+- **🧠 IA:** Claude Code hace preguntas, escribe la historia, arma las escenas, anima, pone los sonidos y corrige. Todo eso consume el límite de tu plan.
+- **⚙️ Programa, sin IA:** Medir la música, revisar las escenas, sacar imágenes fijas y generar el video. Corre en tu computadora, con programas gratuitos.
+
+## Qué incluye el kit
+
+Este kit te ayuda a hacer una película de lanzamiento de unos 30 segundos para tu negocio conversando con la IA, sin programa de edición. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Pedido de la historia (en portugués)](prompts/P1-historia-do-problema.md)**: le pide a la IA 3 versiones de la historia, desde el problema del cliente hasta el llamado final, para que elijas una.
+- **[Pedido de las pruebas reales (en portugués)](prompts/P2-telas-e-numeros-reais.md)**: organiza tus fotos, pantallas y cifras en una tabla y manda quitar de la película la cifra que no tiene fuente.
+- **[Pedido de las imágenes fijas (en portugués)](prompts/P3-imagens-paradas.md)**: arma cada escena como imagen fija, para que apruebes el aspecto visual antes de animar.
+- **[Pedidos de ritmo y sonidos (en portugués)](prompts/P4-musica-e-batida.md)**: orientan a la IA a cambiar las escenas al compás de la música y a poner sonido solo en lo que se ve en pantalla.
+- **[Pedidos de marca y corrección (en portugués)](prompts/P7-sua-marca.md)**: cambian el ejemplo por tu logo, colores y textos y corrigen la película en el segundo que tú señales.
+- **[Película de ejemplo editable](filme/index.html)**: trae una película de 29 segundos en 7 escenas, con efectos de sonido, que la IA usa como modelo para la tuya.
+
+**Lo que viene incluido**
+
+- **[Paso a paso para empezar (en portugués)](COMECE-AQUI.md)**: muestra qué preparar, los costos, el camino en 9 pasos y qué decirle a la IA cuando algo se traba.
+- **[Medidor de compases](ferramentas/mapa_batidas.py)**: mide el ritmo de una música en WAV (tipo de archivo de audio) y señala dónde más sube la energía. Usa Python.
+- **[Generador de efectos de sonido](ferramentas/gerar_sfx.py)**: crea 30 efectos, como chasquidos, clics e impactos, sin usar grabaciones de terceros. Usa Python.
+- **[Tres listas de verificación](checklists)**: muestran qué revisar antes de generar el video, después de generarlo y antes de enviárselo a alguien.
+- **[Método de la muestra (en portugués)](amostra/METODO-DA-AMOSTRA.md)**: enseña a hacer una muestra corta para otro negocio y trae mensajes listos para enviar en privado.
+- **[Avisos de licencia (en portugués)](AVISOS.md)**: explica qué puede ir en la película de tu negocio y avisa que la música del ejemplo no sirve para uso comercial.
+
 ---
 
 ## El proceso, de principio a fin

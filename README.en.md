@@ -52,6 +52,35 @@ After that, just ask `follow the file prompts/P1`, and so on. You don’t need t
 
 The sample is about INEMA.CLUB itself: [`guia/assets/filme-inema.mp4`](guia/assets/filme-inema.mp4). It’s 28.9 s long, at 1920x1080 and 30 frames per second, with 7 scenes, music, and sound effects.
 
+## How much it costs
+
+The guide and the kit are free. You need a computer and a paid Claude plan: the cheapest one with Claude Code cost US$20 per month as of 11/18/2026, billed monthly. The kit does not use a paid API or charge per film. Check the current price on the official website.
+
+- **🧠 AI:** Claude Code asks questions, writes the story, builds the scenes, animates them, adds the sounds, and makes fixes. All of this uses up your plan's limit.
+- **⚙️ Software, no AI:** Measuring the music, checking the scenes, capturing still images, and generating the video. It runs on your computer, with free software.
+
+## What’s in the kit
+
+This kit helps you make a launch film about 30 seconds long for your business by talking with the AI, without video editing software. Here’s what you get:
+
+**The main pieces**
+
+- **[Story prompt (in Portuguese)](prompts/P1-historia-do-problema.md)**: asks the AI for 3 versions of the story, from the customer's problem to the final call to action, so you can pick one.
+- **[Real proof prompt (in Portuguese)](prompts/P2-telas-e-numeros-reais.md)**: organizes your photos, screenshots, and numbers into a table and tells the AI to remove from the film any number that has no source.
+- **[Still images prompt (in Portuguese)](prompts/P3-imagens-paradas.md)**: builds each scene as a still image, so you can approve the look before animating.
+- **[Rhythm and sound prompts (in Portuguese)](prompts/P4-musica-e-batida.md)**: guide the AI to change scenes on the beat of the music and to add sound only to what appears on screen.
+- **[Branding and fix prompts (in Portuguese)](prompts/P7-sua-marca.md)**: swap the example for your logo, colors, and text and fix the film at the second you point to.
+- **[Editable example film](filme/index.html)**: includes a 29-second film in 7 scenes, with sound effects, that the AI uses as a model for yours.
+
+**What comes with it**
+
+- **[Step-by-step guide to get started (in Portuguese)](COMECE-AQUI.md)**: shows what to gather, the costs, the path in 9 steps, and what to tell the AI when something gets stuck.
+- **[Beat meter](ferramentas/mapa_batidas.py)**: measures the tempo of a song in WAV (a type of audio file) and points out where the energy rises the most. Uses Python.
+- **[Sound effects generator](ferramentas/gerar_sfx.py)**: creates 30 effects, such as snaps, clicks, and impacts, without using third-party recordings. Uses Python.
+- **[Three checklists](checklists)**: show what to look at before generating the video, after generating it, and before sending it to someone.
+- **[Sample method (in Portuguese)](amostra/METODO-DA-AMOSTRA.md)**: teaches you to make a short sample for another business and includes ready-made messages to send privately.
+- **[License notices (in Portuguese)](AVISOS.md)**: explains what can go in your business's film and warns that the example music is not for commercial use.
+
 ---
 
 ## The process, from start to finish

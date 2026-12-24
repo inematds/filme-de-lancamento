@@ -113,7 +113,7 @@
   .fecho{margin-top:28px;font:600 1.15rem Sora}
   footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
   .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:3px}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 </head>
 <body>
 
@@ -155,7 +155,7 @@
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">Em uma frase</span>
+  <span class="kicker chip">Para que serve este kit</span>
   <p>Você tem um negócio bom e nenhum vídeo que mostre isso. O <strong>filme por conversa</strong> é um kit grátis e aberto para fazer um filme de lançamento de cerca de 30 segundos, sem programa de edição, conversando em português com o Claude Code, uma IA que cria arquivos no seu computador. Serve para quem tem um pequeno negócio, procura trabalho ou quer uma renda extra e nunca editou vídeo. Você precisa de um computador, de um plano pago do Claude e de fotos do negócio feitas no celular; números, só se tiver. A IA confere o que falta instalar.</p>
   <figure><img src="assets/banner-grade.jpg" width="1400" height="788" loading="lazy" alt="Seis etapas: conte o problema, mostre o que é real, confira parado, corte na batida, revise por segundo e ponha sua marca"></figure>
 </div></section>
@@ -238,6 +238,58 @@
     <div class="card"><span class="num">3</span><h3>Envie em privado</h3><p>Mande pelo WhatsApp, direct ou e-mail do negócio. Faça no máximo um lembrete, depois de uma semana. Publique só depois do sim.</p></div>
   </div>
   <p class="gap"><a href="https://github.com/inematds/filme-de-lancamento/blob/main/amostra/METODO-DA-AMOSTRA.md" target="_blank" rel="noopener">Leia o método completo, com as mensagens prontas</a></p>
+</div></section>
+
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">Quanto custa</span>
+<h2>O que é grátis e o que gasta IA</h2>
+<p class="sub">O guia e o kit são grátis. Você precisa de um computador e de um plano pago do Claude: o mais barato com Claude Code custava US$ 20 por mês em 18/11/2026, no pagamento mensal. O kit não usa API paga nem cobra por filme. Confira o preço atual no site oficial.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 IA</h3><p>O Claude Code faz perguntas, escreve a história, monta as cenas, anima, põe os sons e corrige. Tudo isso gasta o limite do seu plano.</p></div>
+<div class="cu-c"><h3>⚙️ Programa, sem IA</h3><p>Medir a música, conferir as cenas, tirar imagens paradas e gerar o vídeo. Roda no seu computador, com programas gratuitos.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Etapa</th><th>Quem faz</th><th>O que gasta</th><th>Onde se troca o modelo</th></tr>
+<tr><td data-l="Etapa">Contar o negócio e escrever a história</td><td data-l="Quem faz">🧠 Claude Code, com a sua aprovação</td><td data-l="O que gasta">limite do seu plano</td><td data-l="Onde se troca o modelo">o modelo da sessão aberta</td></tr>
+<tr><td data-l="Etapa">Separar fotos, telas e números reais</td><td data-l="Quem faz">🙋 você entrega, a IA organiza</td><td data-l="O que gasta">limite do seu plano</td><td data-l="Onde se troca o modelo">o modelo da sessão aberta</td></tr>
+<tr><td data-l="Etapa">Montar as cenas como imagens paradas</td><td data-l="Quem faz">🧠 Claude Code</td><td data-l="O que gasta">limite do seu plano</td><td data-l="Onde se troca o modelo">o modelo da sessão aberta</td></tr>
+<tr><td data-l="Etapa">Medir a batida da música, se houver</td><td data-l="Quem faz">⚙️ programa em Python</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Animar as cenas e pôr os sons</td><td data-l="Quem faz">🧠 Claude Code</td><td data-l="O que gasta">limite do seu plano</td><td data-l="Onde se troca o modelo">o modelo da sessão aberta</td></tr>
+<tr><td data-l="Etapa">Trocar o exemplo pela sua marca</td><td data-l="Quem faz">🧠 Claude Code, com o seu logo</td><td data-l="O que gasta">limite do seu plano</td><td data-l="Onde se troca o modelo">o modelo da sessão aberta</td></tr>
+<tr><td data-l="Etapa">Conferir as cenas e gerar o vídeo</td><td data-l="Quem faz">⚙️ HyperFrames</td><td data-l="O que gasta">nada</td><td data-l="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><td data-l="Etapa">Assistir e pedir correções por segundo</td><td data-l="Quem faz">🧠 Claude Code, com o que você apontar</td><td data-l="O que gasta">limite do seu plano</td><td data-l="Onde se troca o modelo">o modelo da sessão aberta</td></tr>
+</table></div>
+<p class="cu-n">Não medimos quanto um filme consome do plano; se o limite acabar, espere a renovação e continue na mesma pasta.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">O que vem no kit</span>
+<h2>Tudo o que você recebe, em uma lista</h2>
+<p class="sub">Este kit serve para você fazer um filme de lançamento de cerca de 30 segundos para o seu negócio conversando com a IA, sem programa de edição. Para isso, você recebe tudo o que está na lista abaixo. O kit é grátis e fica numa pasta do seu computador; quem usa as peças é o Claude Code, que exige plano pago.</p>
+<div class="duas">
+<div class="bloco">
+<h3>As peças principais</h3>
+<ul class="lista sim">
+<li><div><strong>Pedido da história</strong><span>pede à IA 3 versões da história, do problema do cliente até a chamada final, para você escolher uma.</span></div></li>
+<li><div><strong>Pedido das provas reais</strong><span>organiza suas fotos, telas e números numa tabela e manda tirar do filme o número que não tem fonte.</span></div></li>
+<li><div><strong>Pedido das imagens paradas</strong><span>monta cada cena como imagem parada, para você aprovar o visual antes de animar.</span></div></li>
+<li><div><strong>Pedidos de ritmo e sons</strong><span>orientam a IA a trocar as cenas na batida da música e a pôr som só no que se vê na tela.</span></div></li>
+<li><div><strong>Pedidos de marca e correção</strong><span>trocam o exemplo pelo seu logo, cores e textos e corrigem o filme pelo segundo que você apontar.</span></div></li>
+<li><div><strong>Filme de exemplo editável</strong><span>traz um filme de 29 segundos em 7 cenas, com efeitos sonoros, que a IA usa como modelo para o seu.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>O que vem junto</h3>
+<ul class="lista sim">
+<li><div><strong>Passo a passo para começar</strong><span>mostra o que separar, os custos, o caminho em 9 passos e o que dizer à IA quando algo trava.</span></div></li>
+<li><div><strong>Medidor de batidas</strong><span>mede o ritmo de uma música em WAV (tipo de arquivo de áudio) e aponta onde a energia mais sobe. Usa Python.</span></div></li>
+<li><div><strong>Gerador de efeitos sonoros</strong><span>cria 30 efeitos, como estalos, cliques e impactos, sem usar gravações de terceiros. Usa Python.</span></div></li>
+<li><div><strong>Três listas de conferência</strong><span>mostram o que olhar antes de gerar o vídeo, depois de gerar e antes de enviar a alguém.</span></div></li>
+<li><div><strong>Método da amostra</strong><span>ensina a fazer uma amostra curta para outro negócio e traz mensagens prontas para enviar em privado.</span></div></li>
+<li><div><strong>Avisos de licença</strong><span>explica o que pode ir no filme do seu negócio e avisa que a música do exemplo não serve para uso comercial.</span></div></li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section id="comecar" class="alt"><div class="wrap">
